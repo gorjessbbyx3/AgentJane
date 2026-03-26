@@ -551,7 +551,7 @@ function HomePage({ setPage }) {
                 Meet <span style={{ fontStyle: "italic" }} className="gold-text">Jane</span>
               </h2>
               <p style={{ color: BRAND.textMuted, fontSize: 15, lineHeight: 1.8, marginBottom: 32 }}>
-                {agent.bio || agent.shortBio || "".split("\n")[0]}
+                {(agent.bio || agent.shortBio || FALLBACK_AGENT.bio || "").split("\n")[0]}
               </p>
               <button className="btn-outline" onClick={() => go("about")} style={{ display: "flex", alignItems: "center", gap: 8 }}>
                 Learn More <ArrowRight size={14} />
@@ -872,15 +872,16 @@ function PropertyDetailPage({ setPage }) {
 function AboutPage({ setPage }) {
   const go = (p) => { setPage(p); window.scrollTo({ top: 0, behavior: "smooth" }); };
   const { data: agent } = useApi(() => api.getAgent(), FALLBACK_AGENT);
+  const { data: stats } = useApi(() => api.getStats(), { yearsExperience: 15 });
   return (
     <div style={{ paddingTop: 120 }}>
       <div className="section-pad" style={{ paddingTop: 40 }}>
         <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(300px, 1fr))", gap: 64, alignItems: "center" }}>
           <Reveal direction="right">
             <div className="img-zoom" style={{ position: "relative" }}>
-              <img src={agent.photoUrl || agent.photo || agent.photoUrl || FALLBACK_AGENT.photo} alt="Jane" style={{ width: "100%", aspectRatio: "3/4", objectFit: "cover" }} />
+              <img src={agent.photoUrl || agent.photo || FALLBACK_AGENT.photo} alt="Jane" style={{ width: "100%", aspectRatio: "3/4", objectFit: "cover" }} />
               <div style={{ position: "absolute", bottom: -16, right: -16, background: BRAND.bgCard, border: `1px solid ${BRAND.border}`, padding: "16px 24px" }}>
-                <div className="font-display gold-text" style={{ fontSize: 32 }}>{stats.yearsExperience || 15}+</div>
+                <div className="font-display gold-text" style={{ fontSize: 32 }}>{stats.yearsExperience || agent.yearsExperience || 15}+</div>
                 <div style={{ fontSize: 10, letterSpacing: "0.15em", textTransform: "uppercase", color: BRAND.textMuted }}>Years in Real Estate</div>
               </div>
             </div>
@@ -888,7 +889,7 @@ function AboutPage({ setPage }) {
           <Reveal direction="left" delay={0.2}>
             <h1 className="font-display" style={{ fontSize: "clamp(40px, 5vw, 60px)", marginBottom: 8 }}>{agent.name}</h1>
             <p style={{ color: BRAND.gold, fontSize: 12, letterSpacing: "0.2em", textTransform: "uppercase", fontWeight: 600, marginBottom: 28 }}>{agent.title || FALLBACK_AGENT.title}</p>
-            {agent.bio || agent.shortBio || "".split("\n\n").map((para, i) => (
+            {(agent.bio || agent.shortBio || FALLBACK_AGENT.bio || "").split("\n\n").map((para, i) => (
               <p key={i} style={{ color: BRAND.textMuted, fontSize: 15, lineHeight: 1.8, marginBottom: 16 }}>{para}</p>
             ))}
             <div style={{ display: "grid", gridTemplateColumns: "1fr 1fr", gap: 24, marginTop: 32, paddingTop: 32, borderTop: `1px solid ${BRAND.border}` }}>
