@@ -25,6 +25,10 @@ tags:
     description: Neighborhood guides
   - name: homeValuation
     description: Home valuation lead capture
+  - name: market
+    description: Market data and trends
+  - name: pages
+    description: Editable page content (buyers, sellers, relocation)
 paths:
   /healthz:
     get:
@@ -381,6 +385,102 @@ paths:
             application/json:
               schema:
                 $ref: "#/components/schemas/ErrorResponse"
+
+  /market:
+    get:
+      operationId: getMarketData
+      tags: [market]
+      summary: Get market data and trends
+      description: Returns current market statistics, historical price data, inventory levels, and trends for charts.
+      parameters:
+        - name: months
+          in: query
+          schema:
+            type: integer
+            default: 7
+          description: Number of months of historical data to return
+        - name: area
+          in: query
+          schema:
+            type: string
+          description: Filter by neighborhood or area
+      responses:
+        "200":
+          description: Market data
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/MarketDataResponse"
+    put:
+      operationId: updateMarketData
+      tags: [market]
+      summary: Update market data
+      description: Push monthly market data from your dashboard. Each entry represents one month of data.
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/MarketDataUpdate"
+      responses:
+        "200":
+          description: Market data updated
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/MarketDataResponse"
+
+  /pages/{slug}:
+    get:
+      operationId: getPageContent
+      tags: [pages]
+      summary: Get editable page content
+      description: "Returns content for static-ish pages (buyers, sellers, relocation). Slug must be one of: buyers, sellers, relocation."
+      parameters:
+        - name: slug
+          in: path
+          required: true
+          schema:
+            type: string
+            enum: [buyers, sellers, relocation]
+      responses:
+        "200":
+          description: Page content
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/PageContent"
+        "404":
+          description: Page not found
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/ErrorResponse"
+    put:
+      operationId: updatePageContent
+      tags: [pages]
+      summary: Update page content
+      description: Update the content for buyers, sellers, or relocation pages from your dashboard.
+      parameters:
+        - name: slug
+          in: path
+          required: true
+          schema:
+            type: string
+            enum: [buyers, sellers, relocation]
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/PageContentUpdate"
+      responses:
+        "200":
+          description: Page updated
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/PageContent"
 
   /stats:
     get:
@@ -1148,3 +1248,159 @@ components:
         - success
         - message
         - leadId
+
+    MarketMetric:
+      type: object
+      properties:
+        label:
+          type: string
+        value:
+          type: string
+        change:
+          type: string
+        changeDirection:
+          type: string
+          enum: [up, down, flat]
+      required:
+        - label
+        - value
+
+    MarketMonthData:
+      type: object
+      properties:
+        month:
+          type: string
+        median:
+          type: number
+          description: Median home price in thousands
+        inventory:
+          type: integer
+        daysOnMarket:
+          type: integer
+        closedSales:
+          type: integer
+        newListings:
+          type: integer
+      required:
+        - month
+        - median
+
+    MarketDataResponse:
+      type: object
+      properties:
+        metrics:
+          type: array
+          items:
+            $ref: "#/components/schemas/MarketMetric"
+          description: Key headline metrics (median price, inventory, etc.)
+        monthlyData:
+          type: array
+          items:
+            $ref: "#/components/schemas/MarketMonthData"
+          description: Historical monthly data for charts
+        updatedAt:
+          type: string
+      required:
+        - metrics
+        - monthlyData
+
+    MarketDataUpdate:
+      type: object
+      properties:
+        metrics:
+          type: array
+          items:
+            $ref: "#/components/schemas/MarketMetric"
+        monthlyData:
+          type: array
+          items:
+            $ref: "#/components/schemas/MarketMonthData"
+
+    PageStep:
+      type: object
+      properties:
+        number:
+          type: string
+        title:
+          type: string
+        description:
+          type: string
+      required:
+        - number
+        - title
+        - description
+
+    PageSection:
+      type: object
+      properties:
+        icon:
+          type: string
+          description: Lucide icon name
+        title:
+          type: string
+        description:
+          type: string
+      required:
+        - title
+        - description
+
+    PageContent:
+      type: object
+      properties:
+        slug:
+          type: string
+        title:
+          type: string
+        subtitle:
+          type: string
+        heroDescription:
+          type: string
+        heroImage:
+          type: string
+        steps:
+          type: array
+          items:
+            $ref: "#/components/schemas/PageStep"
+          description: Step-by-step process (for buyers/sellers pages)
+        sections:
+          type: array
+          items:
+            $ref: "#/components/schemas/PageSection"
+          description: Content sections (for relocation page)
+        ctaText:
+          type: string
+        ctaButtonLabel:
+          type: string
+        ctaButtonPage:
+          type: string
+        updatedAt:
+          type: string
+      required:
+        - slug
+        - title
+
+    PageContentUpdate:
+      type: object
+      properties:
+        title:
+          type: string
+        subtitle:
+          type: string
+        heroDescription:
+          type: string
+        heroImage:
+          type: string
+        steps:
+          type: array
+          items:
+            $ref: "#/components/schemas/PageStep"
+        sections:
+          type: array
+          items:
+            $ref: "#/components/schemas/PageSection"
+        ctaText:
+          type: string
+        ctaButtonLabel:
+          type: string
+        ctaButtonPage:
+          type: string
