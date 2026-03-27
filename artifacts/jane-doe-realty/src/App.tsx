@@ -100,39 +100,39 @@ const FALLBACK_AGENT = {
 };
 
 const FALLBACK_PROPERTIES = [
-  { id: "1", title: "Diamond Head Oceanfront Estate", address: "3200 Diamond Head Rd", city: "Honolulu", state: "HI", zip: "96815", price: 4750000, beds: 5, baths: 4, sqft: 4800, status: "Active", featured: true, type: "Luxury", img: "https://images.unsplash.com/photo-1613490493576-7fde63acd811?w=800&q=80", desc: "Breathtaking 180-degree ocean views from this newly renovated estate perched above Diamond Head. Floor-to-ceiling windows, infinity pool, and private beach access." },
-  { id: "2", title: "Kailua Beach Modern Villa", address: "450 Kawailoa Rd", city: "Kailua", state: "HI", zip: "96734", price: 3200000, beds: 4, baths: 3, sqft: 3600, status: "Active", featured: true, type: "Single Family", img: "https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=800&q=80", desc: "Steps from Kailua Beach, this modern villa seamlessly blends indoor-outdoor living with a gourmet kitchen, resort-style pool, and lush tropical landscaping." },
-  { id: "3", title: "Manoa Valley Plantation Home", address: "3845 Manoa Rd", city: "Honolulu", state: "HI", zip: "96822", price: 1850000, beds: 4, baths: 3, sqft: 2800, status: "Active", featured: true, type: "Single Family", img: "https://images.unsplash.com/photo-1564013799919-ab600027ffc6?w=800&q=80", desc: "Charming plantation-era architecture meets modern luxury in this beautifully restored Manoa home. Original hardwood floors, wraparound lanai, and mountain views." },
-  { id: "4", title: "Waikiki Luxury Penthouse", address: "2120 Lauula St PH", city: "Honolulu", state: "HI", zip: "96815", price: 2400000, beds: 3, baths: 2, sqft: 2200, status: "Pending", featured: false, type: "Condo", img: "https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?w=800&q=80", desc: "Top-floor penthouse with panoramic views of Waikiki Beach and Diamond Head. Private elevator, designer finishes, and five-star amenities." },
-  { id: "5", title: "Hawaii Kai Waterfront", address: "7000 Hawaii Kai Dr", city: "Honolulu", state: "HI", zip: "96825", price: 2900000, beds: 4, baths: 3, sqft: 3200, status: "Active", featured: false, type: "Single Family", img: "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?w=800&q=80", desc: "Marina-front living at its finest. Private dock, open-concept layout, and sunset views over the Koko Marina." },
-  { id: "6", title: "North Shore Surf Retreat", address: "59-123 Ke Nui Rd", city: "Haleiwa", state: "HI", zip: "96712", price: 1650000, beds: 3, baths: 2, sqft: 1800, status: "Sold", featured: false, type: "Single Family", img: "https://images.unsplash.com/photo-1499793983690-e29da59ef1c2?w=800&q=80", desc: "Authentic surf lifestyle home just steps from Pipeline. Open-air living, outdoor shower, and the sound of waves from every room." },
+  { id: "1", title: "Diamond Head Oceanfront Estate", address: "3200 Diamond Head Rd", city: "Honolulu", state: "HI", zip: "96815", price: 4750000, bedrooms: 5, bathrooms: 4, sqft: 4800, status: "Active", featured: true, type: "Luxury", images: [{url: "https://images.unsplash.com/photo-1613490493576-7fde63acd811?w=800&q=80", isPrimary: true}], description: "Breathtaking 180-degree ocean views from this newly renovated estate perched above Diamond Head. Floor-to-ceiling windows, infinity pool, and private beach access." },
+  { id: "2", title: "Kailua Beach Modern Villa", address: "450 Kawailoa Rd", city: "Kailua", state: "HI", zip: "96734", price: 3200000, bedrooms: 4, bathrooms: 3, sqft: 3600, status: "Active", featured: true, type: "Single Family", images: [{url: "https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=800&q=80", isPrimary: true}], description: "Steps from Kailua Beach, this modern villa seamlessly blends indoor-outdoor living with a gourmet kitchen, resort-style pool, and lush tropical landscaping." },
+  { id: "3", title: "Manoa Valley Plantation Home", address: "3845 Manoa Rd", city: "Honolulu", state: "HI", zip: "96822", price: 1850000, bedrooms: 4, bathrooms: 3, sqft: 2800, status: "Active", featured: true, type: "Single Family", images: [{url: "https://images.unsplash.com/photo-1564013799919-ab600027ffc6?w=800&q=80", isPrimary: true}], description: "Charming plantation-era architecture meets modern luxury in this beautifully restored Manoa home. Original hardwood floors, wraparound lanai, and mountain views." },
+  { id: "4", title: "Waikiki Luxury Penthouse", address: "2120 Lauula St PH", city: "Honolulu", state: "HI", zip: "96815", price: 2400000, bedrooms: 3, bathrooms: 2, sqft: 2200, status: "Pending", featured: false, type: "Condo", images: [{url: "https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?w=800&q=80", isPrimary: true}], description: "Top-floor penthouse with panoramic views of Waikiki Beach and Diamond Head. Private elevator, designer finishes, and five-star amenities." },
+  { id: "5", title: "Hawaii Kai Waterfront", address: "7000 Hawaii Kai Dr", city: "Honolulu", state: "HI", zip: "96825", price: 2900000, bedrooms: 4, bathrooms: 3, sqft: 3200, status: "Active", featured: false, type: "Single Family", images: [{url: "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?w=800&q=80", isPrimary: true}], description: "Marina-front living at its finest. Private dock, open-concept layout, and sunset views over the Koko Marina." },
+  { id: "6", title: "North Shore Surf Retreat", address: "59-123 Ke Nui Rd", city: "Haleiwa", state: "HI", zip: "96712", price: 1650000, bedrooms: 3, bathrooms: 2, sqft: 1800, status: "Sold", featured: false, type: "Single Family", images: [{url: "https://images.unsplash.com/photo-1499793983690-e29da59ef1c2?w=800&q=80", isPrimary: true}], description: "Authentic surf lifestyle home just steps from Pipeline. Open-air living, outdoor shower, and the sound of waves from every room." },
 ];
 
 const FALLBACK_NEIGHBORHOODS = [
-  { id: "kaimuki", name: "Kaimuki", tagline: "Eclectic local character", desc: "Known for its eclectic local character and convenience. Walkable streets lined with boutique shops, craft coffee, and some of Honolulu's best restaurants.", img: "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=800&q=80", medianPrice: "$985K", growth: "+4.2%" },
-  { id: "kailua", name: "Kailua", tagline: "World-class beaches", desc: "Home to consistently ranked world-class beaches. A family-friendly town with excellent schools, charming boutiques, and an active outdoor lifestyle.", img: "https://images.unsplash.com/photo-1559827260-dc66d52bef19?w=800&q=80", medianPrice: "$1.4M", growth: "+6.1%" },
-  { id: "manoa", name: "Mānoa", tagline: "Lush valley living", desc: "Known for its beautiful historical plantation style architecture, lush greenery, and cool valley breezes. Home to the University of Hawaii.", img: "https://images.unsplash.com/photo-1518495973542-4542c06a5843?w=800&q=80", medianPrice: "$1.2M", growth: "+3.8%" },
-  { id: "north-shore", name: "North Shore", tagline: "Surf culture lifestyle", desc: "Known for its legendary surf culture and laidback lifestyle. World-famous waves in winter, calm snorkeling in summer, and farm-to-table dining year-round.", img: "https://images.unsplash.com/photo-1505228395891-9a51e7e86bf6?w=800&q=80", medianPrice: "$1.1M", growth: "+5.3%" },
-  { id: "hawaii-kai", name: "Hawai'i Kai", tagline: "Marina & waterfront living", desc: "Known for the Hawaii Kai Marina, easy ocean access and waterfront living. A master-planned community with golf, hiking, and water sports.", img: "https://images.unsplash.com/photo-1506929562872-bb421503ef21?w=800&q=80", medianPrice: "$1.3M", growth: "+4.7%" },
-  { id: "kaneohe", name: "Kāne'ohe", tagline: "Peaceful windward living", desc: "Known for cooler weather and peaceful neighborhoods on the windward side. Sandbar adventures, botanical gardens, and breathtaking mountain ridges.", img: "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=800&q=80", medianPrice: "$890K", growth: "+3.5%" },
+  { id: "kaimuki", name: "Kaimuki", tagline: "Eclectic local character", description: "Known for its eclectic local character and convenience. Walkable streets lined with boutique shops, craft coffee, and some of Honolulu's best restaurants.", images: [{url: "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=800&q=80", isPrimary: true}], medianHomePrice: "$985K", growth: "+4.2%" },
+  { id: "kailua", name: "Kailua", tagline: "World-class beaches", description: "Home to consistently ranked world-class beaches. A family-friendly town with excellent schools, charming boutiques, and an active outdoor lifestyle.", images: [{url: "https://images.unsplash.com/photo-1559827260-dc66d52bef19?w=800&q=80", isPrimary: true}], medianHomePrice: "$1.4M", growth: "+6.1%" },
+  { id: "manoa", name: "Mānoa", tagline: "Lush valley living", description: "Known for its beautiful historical plantation style architecture, lush greenery, and cool valley breezes. Home to the University of Hawaii.", images: [{url: "https://images.unsplash.com/photo-1518495973542-4542c06a5843?w=800&q=80", isPrimary: true}], medianHomePrice: "$1.2M", growth: "+3.8%" },
+  { id: "north-shore", name: "North Shore", tagline: "Surf culture lifestyle", description: "Known for its legendary surf culture and laidback lifestyle. World-famous waves in winter, calm snorkeling in summer, and farm-to-table dining year-round.", images: [{url: "https://images.unsplash.com/photo-1505228395891-9a51e7e86bf6?w=800&q=80", isPrimary: true}], medianHomePrice: "$1.1M", growth: "+5.3%" },
+  { id: "hawaii-kai", name: "Hawai'i Kai", tagline: "Marina & waterfront living", description: "Known for the Hawaii Kai Marina, easy ocean access and waterfront living. A master-planned community with golf, hiking, and water sports.", images: [{url: "https://images.unsplash.com/photo-1506929562872-bb421503ef21?w=800&q=80", isPrimary: true}], medianHomePrice: "$1.3M", growth: "+4.7%" },
+  { id: "kaneohe", name: "Kāne'ohe", tagline: "Peaceful windward living", description: "Known for cooler weather and peaceful neighborhoods on the windward side. Sandbar adventures, botanical gardens, and breathtaking mountain ridges.", images: [{url: "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=800&q=80", isPrimary: true}], medianHomePrice: "$890K", growth: "+3.5%" },
 ];
 
 const FALLBACK_TESTIMONIALS = [
-  { name: "George C.", text: "Jane guided us through selling our home on Wilhelmina Rise with extraordinary professionalism. After an extensive interview process, she stood out for her market knowledge and genuine care.", rating: 5, type: "Seller" },
-  { name: "Jenely S.", text: "I searched for nearly 3 years, unsure if I even wanted to buy. Jane stayed patient the entire time and ultimately helped me find my perfect home. She's honestly amazing.", rating: 5, type: "Buyer" },
-  { name: "Dan W.", text: "As a first-time buyer, I had no idea what I was getting into. Jane assembled an incredible team and walked me through every step. I couldn't have done it without her.", rating: 5, type: "Buyer" },
-  { name: "Claire K.", text: "Jane definitely exceeded our expectations! She went above and beyond coordinating our purchase remotely. Everything went smoothly even though we were navigating from the mainland.", rating: 5, type: "Buyer" },
-  { name: "Lisa H.", text: "We had been on the market 300+ days with another agent. Jane stepped in, redid everything from photos to staging, and had us under contract within weeks.", rating: 5, type: "Seller" },
-  { name: "Nick Z.", text: "Purchased a condo with Jane and she was great from start to finish. Very communicative and I'll be returning for any future Oahu real estate needs!", rating: 5, type: "Buyer" },
+  { clientName: "George C.", quote: "Jane guided us through selling our home on Wilhelmina Rise with extraordinary professionalism. After an extensive interview process, she stood out for her market knowledge and genuine care.", rating: 5, transactionType: "sold" },
+  { clientName: "Jenely S.", quote: "I searched for nearly 3 years, unsure if I even wanted to buy. Jane stayed patient the entire time and ultimately helped me find my perfect home. She's honestly amazing.", rating: 5, transactionType: "bought" },
+  { clientName: "Dan W.", quote: "As a first-time buyer, I had no idea what I was getting into. Jane assembled an incredible team and walked me through every step. I couldn't have done it without her.", rating: 5, transactionType: "bought" },
+  { clientName: "Claire K.", quote: "Jane definitely exceeded our expectations! She went above and beyond coordinating our purchase remotely. Everything went smoothly even though we were navigating from the mainland.", rating: 5, transactionType: "bought" },
+  { clientName: "Lisa H.", quote: "We had been on the market 300+ days with another agent. Jane stepped in, redid everything from photos to staging, and had us under contract within weeks.", rating: 5, transactionType: "sold" },
+  { clientName: "Nick Z.", quote: "Purchased a condo with Jane and she was great from start to finish. Very communicative and I'll be returning for any future Oahu real estate needs!", rating: 5, transactionType: "bought" },
 ];
 
 const FALLBACK_BLOG_POSTS = [
-  { id: "1", slug: "why-oahu-buyers-are-winning-right-now", title: "Why O'ahu Buyers Are Winning Right Now (And Sellers Should Pay Attention)", excerpt: "For the first time in three years, buyers have real negotiating power on O'ahu. Inventory is up 22%, price reductions are climbing, and mortgage rate locks are getting creative. Here's how smart buyers are capitalizing — and what sellers need to do differently.", category: "Market Intelligence", date: "Mar 22, 2026", readTime: 7, img: "https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?w=800&q=80", featured: true },
-  { id: "2", slug: "i-toured-50-open-houses-so-you-dont-have-to", title: "I Toured 50 Open Houses in 30 Days — Here's What Actually Sells", excerpt: "After walking through 50 properties across every neighborhood on O'ahu, patterns emerged. The homes that went under contract fast all shared 5 specific things. Spoiler: granite countertops aren't one of them.", category: "Behind The Scenes", date: "Mar 14, 2026", readTime: 9, img: "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=800&q=80" },
-  { id: "3", slug: "the-hidden-cost-of-waiting-to-sell", title: "The Hidden Cost of 'Waiting for the Right Time' to Sell Your Home", excerpt: "Every month you wait to list, you're not just losing potential equity — you're competing against an increasingly savvy buyer pool armed with better data than ever. I break down the real math behind the 'I'll wait' decision.", category: "Seller Reality Check", date: "Mar 5, 2026", readTime: 6, img: "https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=800&q=80" },
-  { id: "4", slug: "kaimuki-vs-kailua-the-real-comparison", title: "Kaimuki vs. Kailua: The Honest Comparison Nobody Else Will Give You", excerpt: "Two of O'ahu's most beloved neighborhoods, but wildly different lifestyles. I've sold homes in both for 15 years. Here's the unfiltered truth about schools, commutes, appreciation rates, and which one actually fits your life.", category: "Neighborhood Deep Dive", date: "Feb 24, 2026", readTime: 11, img: "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=800&q=80" },
-  { id: "5", slug: "what-mainland-buyers-get-wrong-about-hawaii", title: "What Mainland Buyers Get Wrong About Buying in Hawai'i", excerpt: "After helping 60+ families relocate to the islands, I've seen the same mistakes repeated. From underestimating hurricane insurance to not understanding leasehold vs. fee simple, these are the traps — and how to avoid them.", category: "Relocation Intel", date: "Feb 15, 2026", readTime: 8, img: "https://images.unsplash.com/photo-1505228395891-9a51e7e86bf6?w=800&q=80" },
-  { id: "6", slug: "my-2026-prediction-for-hawaii-kai", title: "My Bold 2026 Prediction for Hawai'i Kai (And the Data Behind It)", excerpt: "I'm going on record: Hawai'i Kai is the most undervalued neighborhood on O'ahu right now. New marina renovations, school improvements, and the Costco effect are converging. Here's my full analysis.", category: "Investment Thesis", date: "Feb 6, 2026", readTime: 10, img: "https://images.unsplash.com/photo-1506929562872-bb421503ef21?w=800&q=80" },
+  { id: "1", slug: "why-oahu-buyers-are-winning-right-now", title: "Why O'ahu Buyers Are Winning Right Now (And Sellers Should Pay Attention)", excerpt: "For the first time in three years, buyers have real negotiating power on O'ahu. Inventory is up 22%, price reductions are climbing, and mortgage rate locks are getting creative. Here's how smart buyers are capitalizing — and what sellers need to do differently.", category: "Market Intelligence", date: "Mar 22, 2026", readTime: 7, images: [{url: "https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?w=800&q=80", isPrimary: true}], featured: true },
+  { id: "2", slug: "i-toured-50-open-houses-so-you-dont-have-to", title: "I Toured 50 Open Houses in 30 Days — Here's What Actually Sells", excerpt: "After walking through 50 properties across every neighborhood on O'ahu, patterns emerged. The homes that went under contract fast all shared 5 specific things. Spoiler: granite countertops aren't one of them.", category: "Behind The Scenes", date: "Mar 14, 2026", readTime: 9, images: [{url: "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=800&q=80", isPrimary: true}] },
+  { id: "3", slug: "the-hidden-cost-of-waiting-to-sell", title: "The Hidden Cost of 'Waiting for the Right Time' to Sell Your Home", excerpt: "Every month you wait to list, you're not just losing potential equity — you're competing against an increasingly savvy buyer pool armed with better data than ever. I break down the real math behind the 'I'll wait' decision.", category: "Seller Reality Check", date: "Mar 5, 2026", readTime: 6, images: [{url: "https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=800&q=80", isPrimary: true}] },
+  { id: "4", slug: "kaimuki-vs-kailua-the-real-comparison", title: "Kaimuki vs. Kailua: The Honest Comparison Nobody Else Will Give You", excerpt: "Two of O'ahu's most beloved neighborhoods, but wildly different lifestyles. I've sold homes in both for 15 years. Here's the unfiltered truth about schools, commutes, appreciation rates, and which one actually fits your life.", category: "Neighborhood Deep Dive", date: "Feb 24, 2026", readTime: 11, images: [{url: "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=800&q=80", isPrimary: true}] },
+  { id: "5", slug: "what-mainland-buyers-get-wrong-about-hawaii", title: "What Mainland Buyers Get Wrong About Buying in Hawai'i", excerpt: "After helping 60+ families relocate to the islands, I've seen the same mistakes repeated. From underestimating hurricane insurance to not understanding leasehold vs. fee simple, these are the traps — and how to avoid them.", category: "Relocation Intel", date: "Feb 15, 2026", readTime: 8, images: [{url: "https://images.unsplash.com/photo-1505228395891-9a51e7e86bf6?w=800&q=80", isPrimary: true}] },
+  { id: "6", slug: "my-2026-prediction-for-hawaii-kai", title: "My Bold 2026 Prediction for Hawai'i Kai (And the Data Behind It)", excerpt: "I'm going on record: Hawai'i Kai is the most undervalued neighborhood on O'ahu right now. New marina renovations, school improvements, and the Costco effect are converging. Here's my full analysis.", category: "Investment Thesis", date: "Feb 6, 2026", readTime: 10, images: [{url: "https://images.unsplash.com/photo-1506929562872-bb421503ef21?w=800&q=80", isPrimary: true}] },
 ];
 
 const FALLBACK_MARKET_DATA = [
@@ -463,10 +463,18 @@ function HomePage({ setPage }) {
       <section style={{ position: "relative", height: "100vh", minHeight: 700, overflow: "hidden", display: "flex", alignItems: "center", justifyContent: "center" }}>
         <div style={{
           position: "absolute", inset: 0, zIndex: 0,
-          transform: `translateY(${scrollY * 0.3}px) scale(${1 + scrollY * 0.0002})`,
-          transition: "transform 0.1s linear",
+          transform: `translateY(${scrollY * 0.15}px)`,
         }}>
-          <img src="https://images.unsplash.com/photo-1613490493576-7fde63acd811?w=2000&q=90" alt="" style={{ width: "100%", height: "120%", objectFit: "cover", objectPosition: "center 30%" }} />
+          <video
+            autoPlay
+            muted
+            loop
+            playsInline
+            poster="https://images.unsplash.com/photo-1613490493576-7fde63acd811?w=2000&q=90"
+            style={{ width: "100%", height: "120%", objectFit: "cover", objectPosition: "center 30%" }}
+          >
+            <source src="https://videos.pexels.com/video-files/4328780/4328780-hd_1920_1080_30fps.mp4" type="video/mp4" />
+          </video>
         </div>
         <div style={{ position: "absolute", inset: 0, background: `linear-gradient(to bottom, ${BRAND.bg}55 0%, ${BRAND.bg}99 50%, ${BRAND.bg} 100%)` }} />
         
@@ -616,7 +624,7 @@ function HomePage({ setPage }) {
             {(nResp?.neighborhoods || FALLBACK_NEIGHBORHOODS).slice(0, 4).map((n, i) => (
               <Reveal key={n.id} delay={i * 0.1}>
                 <div className="card-hover img-zoom" onClick={() => go("neighborhoods")} style={{ cursor: "pointer", position: "relative", overflow: "hidden", aspectRatio: "4/3" }}>
-                  <img src={n.img} alt={n.name} style={{ width: "100%", height: "100%", objectFit: "cover" }} />
+                  <img src={n.coverImage || n.img} alt={n.name} style={{ width: "100%", height: "100%", objectFit: "cover" }} />
                   <div style={{ position: "absolute", inset: 0, background: "linear-gradient(to top, rgba(10,10,10,0.9) 0%, transparent 60%)" }} />
                   <div style={{ position: "absolute", bottom: 0, left: 0, padding: 24 }}>
                     <h3 className="font-display" style={{ fontSize: 26, marginBottom: 4 }}>{n.name}</h3>
@@ -695,10 +703,10 @@ function TestimonialCarousel({ testimonials = [] }) {
           {[...Array(t.rating)].map((_, i) => <Star key={i} size={18} fill={BRAND.gold} color={BRAND.gold} />)}
         </div>
         <p className="font-display" style={{ fontSize: "clamp(20px, 3vw, 28px)", fontStyle: "italic", lineHeight: 1.6, marginBottom: 28, color: BRAND.text }}>
-          "{t.text}"
+          "{t.quote || t.text}"
         </p>
-        <div style={{ color: BRAND.gold, fontSize: 12, letterSpacing: "0.15em", textTransform: "uppercase", fontWeight: 600 }}>{t.name}</div>
-        <div style={{ color: BRAND.textDim, fontSize: 11, letterSpacing: "0.1em", textTransform: "uppercase", marginTop: 4 }}>{t.type}</div>
+        <div style={{ color: BRAND.gold, fontSize: 12, letterSpacing: "0.15em", textTransform: "uppercase", fontWeight: 600 }}>{t.clientName || t.name}</div>
+        <div style={{ color: BRAND.textDim, fontSize: 11, letterSpacing: "0.1em", textTransform: "uppercase", marginTop: 4 }}>{t.transactionType || t.type}</div>
       </div>
       <div style={{ display: "flex", justifyContent: "center", gap: 8, marginTop: 36 }}>
         {testimonials.map((_, i) => (
@@ -720,7 +728,7 @@ function PropertyCard({ property: p, onClick }) {
   return (
     <div className="card-hover" onClick={onClick} style={{ cursor: "pointer", background: BRAND.bgCard, border: `1px solid ${BRAND.border}`, overflow: "hidden" }}>
       <div className="img-zoom" style={{ position: "relative", aspectRatio: "4/3" }}>
-        <img src={p.img} alt={p.title} style={{ width: "100%", height: "100%", objectFit: "cover" }} />
+        <img src={p.images?.[0]?.url || p.img || "https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=800&q=80"} alt={p.title} style={{ width: "100%", height: "100%", objectFit: "cover" }} />
         <div style={{ position: "absolute", top: 12, left: 12, display: "flex", gap: 8 }}>
           {p.featured && <span style={{ background: BRAND.gold, color: BRAND.bg, fontSize: 10, fontWeight: 700, padding: "4px 10px", letterSpacing: "0.1em", textTransform: "uppercase" }}>Featured</span>}
           <span style={{ background: `${BRAND.bg}CC`, color: BRAND.text, fontSize: 10, fontWeight: 600, padding: "4px 10px", letterSpacing: "0.1em", textTransform: "uppercase", border: `1px solid ${BRAND.border}` }}>{p.status}</span>
@@ -731,8 +739,8 @@ function PropertyCard({ property: p, onClick }) {
         <h3 className="font-display" style={{ fontSize: 18, marginBottom: 6, lineHeight: 1.3 }}>{p.title}</h3>
         <p style={{ color: BRAND.textMuted, fontSize: 13, marginBottom: 16 }}>{p.address}, {p.city}</p>
         <div style={{ display: "flex", gap: 20, paddingTop: 16, borderTop: `1px solid ${BRAND.border}`, fontSize: 13, color: BRAND.textMuted }}>
-          <span style={{ display: "flex", alignItems: "center", gap: 6 }}><Bed size={14} color={BRAND.gold} />{p.beds}</span>
-          <span style={{ display: "flex", alignItems: "center", gap: 6 }}><Bath size={14} color={BRAND.gold} />{p.baths}</span>
+          <span style={{ display: "flex", alignItems: "center", gap: 6 }}><Bed size={14} color={BRAND.gold} />{p.bedrooms}</span>
+          <span style={{ display: "flex", alignItems: "center", gap: 6 }}><Bath size={14} color={BRAND.gold} />{p.bathrooms}</span>
           <span style={{ display: "flex", alignItems: "center", gap: 6 }}><Square size={14} color={BRAND.gold} />{p.sqft.toLocaleString()}</span>
         </div>
       </div>
@@ -820,7 +828,7 @@ function PropertyDetailPage({ setPage }) {
 
         <Reveal delay={0.1}>
           <div className="img-zoom" style={{ marginBottom: 48, border: `1px solid ${BRAND.border}` }}>
-            <img src={p.img} alt={p.title} style={{ width: "100%", aspectRatio: "21/9", objectFit: "cover" }} />
+            <img src={p.images?.[0]?.url || p.img || "https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=800&q=80"} alt={p.title} style={{ width: "100%", aspectRatio: "21/9", objectFit: "cover" }} />
           </div>
         </Reveal>
 
@@ -829,8 +837,8 @@ function PropertyDetailPage({ setPage }) {
             <Reveal>
               <div style={{ display: "grid", gridTemplateColumns: "repeat(3, 1fr)", gap: 24, padding: "32px 0", borderTop: `1px solid ${BRAND.border}`, borderBottom: `1px solid ${BRAND.border}`, textAlign: "center", marginBottom: 40 }}>
                 {[
-                  { icon: <Bed size={24} color={BRAND.gold} />, val: p.beds, label: "Bedrooms" },
-                  { icon: <Bath size={24} color={BRAND.gold} />, val: p.baths, label: "Bathrooms" },
+                  { icon: <Bed size={24} color={BRAND.gold} />, val: p.bedrooms || p.beds, label: "Bedrooms" },
+                  { icon: <Bath size={24} color={BRAND.gold} />, val: p.bathrooms || p.baths, label: "Bathrooms" },
                   { icon: <Square size={24} color={BRAND.gold} />, val: p.sqft.toLocaleString(), label: "Sq Ft" },
                 ].map((s, i) => (
                   <div key={i}>{s.icon}<div className="font-display" style={{ fontSize: 28, margin: "8px 0 4px" }}>{s.val}</div><div style={{ fontSize: 10, letterSpacing: "0.15em", textTransform: "uppercase", color: BRAND.textMuted }}>{s.label}</div></div>
@@ -839,7 +847,7 @@ function PropertyDetailPage({ setPage }) {
             </Reveal>
             <Reveal delay={0.1}>
               <h3 className="font-display" style={{ fontSize: 28, marginBottom: 16 }}>About This Property</h3>
-              <p style={{ color: BRAND.textMuted, fontSize: 15, lineHeight: 1.8 }}>{p.desc}</p>
+              <p style={{ color: BRAND.textMuted, fontSize: 15, lineHeight: 1.8 }}>{p.description || p.desc}</p>
             </Reveal>
           </div>
 
@@ -931,18 +939,18 @@ function NeighborhoodsPage() {
             <Reveal key={n.id} delay={i * 0.1} direction="up">
               <div className="card-hover" style={{ background: BRAND.bgCard, border: `1px solid ${BRAND.border}`, overflow: "hidden" }}>
                 <div className="img-zoom" style={{ aspectRatio: "16/9" }}>
-                  <img src={n.img} alt={n.name} style={{ width: "100%", height: "100%", objectFit: "cover" }} />
+                  <img src={n.coverImage || n.img} alt={n.name} style={{ width: "100%", height: "100%", objectFit: "cover" }} />
                 </div>
                 <div style={{ padding: 28 }}>
                   <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", marginBottom: 12 }}>
                     <h3 className="font-display" style={{ fontSize: 26 }}>{n.name}</h3>
                     <span className="gold-text" style={{ fontSize: 12, fontWeight: 600 }}>{n.growth}</span>
                   </div>
-                  <p style={{ color: BRAND.textMuted, fontSize: 14, lineHeight: 1.7, marginBottom: 20 }}>{n.desc}</p>
+                  <p style={{ color: BRAND.textMuted, fontSize: 14, lineHeight: 1.7, marginBottom: 20 }}>{n.description || n.desc}</p>
                   <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", paddingTop: 16, borderTop: `1px solid ${BRAND.border}` }}>
                     <div>
                       <div style={{ fontSize: 10, letterSpacing: "0.12em", textTransform: "uppercase", color: BRAND.textDim }}>Median Price</div>
-                      <div className="font-display gold-text" style={{ fontSize: 20 }}>{n.medianPrice}</div>
+                      <div className="font-display gold-text" style={{ fontSize: 20 }}>{n.medianHomePrice || n.medianPrice || "N/A"}</div>
                     </div>
                     <span style={{ color: BRAND.gold, fontSize: 11, letterSpacing: "0.12em", textTransform: "uppercase", fontWeight: 600, display: "flex", alignItems: "center", gap: 6, cursor: "pointer" }}>
                       View Guide <ArrowRight size={14} />
@@ -1318,7 +1326,7 @@ function BuyersPage({ setPage }) {
               <div className="font-display gold-text" style={{ fontSize: 48, lineHeight: 1 }}>{step.num}</div>
               <div>
                 <h3 className="font-display" style={{ fontSize: 26, marginBottom: 8 }}>{step.title}</h3>
-                <p style={{ color: BRAND.textMuted, fontSize: 15, lineHeight: 1.7 }}>{step.desc}</p>
+                <p style={{ color: BRAND.textMuted, fontSize: 15, lineHeight: 1.7 }}>{step.description || step.desc}</p>
               </div>
             </div>
           </Reveal>
@@ -1370,7 +1378,7 @@ function SellersPage({ setPage }) {
               <div className="font-display gold-text" style={{ fontSize: 48, lineHeight: 1 }}>{step.num}</div>
               <div>
                 <h3 className="font-display" style={{ fontSize: 26, marginBottom: 8 }}>{step.title}</h3>
-                <p style={{ color: BRAND.textMuted, fontSize: 15, lineHeight: 1.7 }}>{step.desc}</p>
+                <p style={{ color: BRAND.textMuted, fontSize: 15, lineHeight: 1.7 }}>{step.description || step.desc}</p>
               </div>
             </div>
           </Reveal>
@@ -1488,7 +1496,7 @@ function RelocationPage({ setPage }) {
               <div style={{ width: 56, height: 56, background: BRAND.bgCard, border: `1px solid ${BRAND.border}`, display: "flex", alignItems: "center", justifyContent: "center", flexShrink: 0 }}>{s.icon}</div>
               <div>
                 <h3 className="font-display" style={{ fontSize: 24, marginBottom: 8 }}>{s.title}</h3>
-                <p style={{ color: BRAND.textMuted, fontSize: 15, lineHeight: 1.7 }}>{s.desc}</p>
+                <p style={{ color: BRAND.textMuted, fontSize: 15, lineHeight: 1.7 }}>{s.description || s.desc}</p>
               </div>
             </div>
           </Reveal>
@@ -1524,11 +1532,11 @@ function TestimonialsPage() {
                 <div style={{ display: "flex", gap: 4, marginBottom: 16 }}>
                   {[...Array(t.rating)].map((_, j) => <Star key={j} size={16} fill={BRAND.gold} color={BRAND.gold} />)}
                 </div>
-                <p className="font-display" style={{ fontSize: 17, fontStyle: "italic", lineHeight: 1.6, marginBottom: 20 }}>"{t.text}"</p>
+                <p className="font-display" style={{ fontSize: 17, fontStyle: "italic", lineHeight: 1.6, marginBottom: 20 }}>"{t.quote || t.text}"</p>
                 <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", paddingTop: 16, borderTop: `1px solid ${BRAND.border}` }}>
                   <div>
-                    <div style={{ color: BRAND.gold, fontSize: 13, fontWeight: 600 }}>{t.name}</div>
-                    <div style={{ color: BRAND.textDim, fontSize: 11, textTransform: "uppercase", letterSpacing: "0.1em" }}>{t.type}</div>
+                    <div style={{ color: BRAND.gold, fontSize: 13, fontWeight: 600 }}>{t.clientName || t.name}</div>
+                    <div style={{ color: BRAND.textDim, fontSize: 11, textTransform: "uppercase", letterSpacing: "0.1em" }}>{t.transactionType || t.type}</div>
                   </div>
                 </div>
               </div>
